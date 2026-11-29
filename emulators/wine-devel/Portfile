@@ -6,7 +6,7 @@ PortGroup                   muniversal 1.1
 
 # Keep the wine-stable, wine-devel and wine-crossover portfiles as similar as possible.
 
-github.setup                wine-mirror wine 11.22 wine-
+github.setup                wine-mirror wine 11.23 wine-
 github.tarball_from         archive
 name                        wine-devel
 conflicts                   wine-stable wine-staging wine-crossover
@@ -35,9 +35,9 @@ long_description \
 
 checksums \
     ${distname}${extract.suffix} \
-    rmd160  19e35ed446339b7e788b37e55a03258c18d057c1 \
-    sha256  4f36ffee1b638a205174a10121ea4ca3bdb82c672b541385d56584318b210636 \
-    size    75801935
+    rmd160  255bd9c8f3947d6483a77e4cabda7aaeed6e963a \
+    sha256  8e44c3759cf8eaf123f18b447c42afa198ffa674033408717f65f54e2ad177a6 \
+    size    75874824
 
 depends_build \
     bin:flex:flex \
@@ -136,9 +136,9 @@ subport wine-staging {
 
     checksums-append \
         ${wine_staging_distfile} \
-        rmd160  ef2c8a9a6a481e1397cd80d0dbd9f7e3f773975c \
-        sha256  9c7dd979f23c551fa15caa16ba1ea039ab74c2ee5b17fdd471b5115f74a6ceb1 \
-        size    9349116
+        rmd160  92c048185654a086810f7b7dcd053448a0ff1648 \
+        sha256  f63aad71782cf882e50a027540049641324d789b13491b2f3191c418891d463f \
+        size    9194931
 
     depends_patch-append    port:autoconf
 
