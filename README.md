@@ -6,9 +6,9 @@ A MacPorts overlay that provides recent versions of wine.
 ## This repository provides
 - `CrossOver`               *(v26.3.0)*
 - `crossovertricks`         *(winetricks wrapper for CrossOver)*
-- `gstreamer.framework`     *(v1.28.1)*
-- `gstreamer-runtime`       *(v1.28.1)*
-- `gstreamer-development`   *(v1.28.1)*
+- `gstreamer.framework`     *(v1.28.9)*
+- `gstreamer-runtime`       *(v1.28.9)*
+- `gstreamer-development`   *(v1.28.9)*
 - `libinotify`              *(v20240724)*
 - `MacOSX.sdk`              *(Multiple MacOSX SDKs)*
 - `mingw-w64-pkgconfig`
