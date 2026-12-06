@@ -45,7 +45,7 @@ subport ${name}-11.3.0 {
     use_xz          yes
 }
 
-# wine-devel (11.16)
+# wine-devel (11.23)
 subport ${name}-11.3.0-arm64 {
     version         11.3.0
     revision        0
