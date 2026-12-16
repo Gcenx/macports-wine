@@ -3,14 +3,14 @@
 PortSystem          1.0
 PortGroup           github 1.0
 
-github.setup        mstorsjo llvm-mingw 20261117
+github.setup        mstorsjo llvm-mingw 20261215
 github.tarball_from releases
 platforms           {darwin any >= 15}
 categories          cross
 supported_archs     arm64 x86_64
 license             NCSA
 maintainers         {@Gcenx}
-set llvm_version    23.1.6
+set llvm_version    23.1.8
 
 description         {An LLVM/Clang/LLD based mingw-64 toolchain}
 long_description    ${description}
@@ -18,7 +18,7 @@ long_description    ${description}
 distname            ${github.project}-${version}-ucrt-macos-universal
 use_xz              yes
 
-checksums           sha256  98d340bbb8d46b09ad6886ffba88bd9d5415e131c316de48e6bd7647377446aa
+checksums           sha256  b4351e7d29b9b0a706802a29e9006b0c617e06608d8d781d521d463c783bf46c
 
 use_configure       no
 build {}
