@@ -119,7 +119,7 @@ configure.args-append \
     --disable-winebth_sys
 
 # This causes Wine to crash when building with Xcode 27.
-if {${os.major} == 26} {
+if {${os.major} == 25} {
     configure.env-append    ac_cv_func_pipe2=no
 }
 
