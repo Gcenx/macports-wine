@@ -146,12 +146,6 @@ subport wine-staging {
         size    9194931
 
     depends_patch-append    port:autoconf
-
-    # Applying staging before other patchfiles
-    pre-patch {
-        system -W ${worksrcpath} \
-            "${workpath}/wine-staging-${staging_version}/staging/patchinstall.py --all"
-    }
 }
 
 variant gphoto description "Build ${subport} with support for digital cameras" {
@@ -188,6 +182,14 @@ configure.env-append        "CROSSCFLAGS=${configure.optflags}"
 
 # Were only installing wine not the development files
 destroot.target             install-lib
+
+pre-patch {
+    # Applying staging before other patchfiles
+    if {${subport} eq "wine-staging"} {
+        system -W ${worksrcpath} \
+            "${workpath}/wine-staging-${staging_version}/staging/patchinstall.py --all"
+    }
+}
 
 pre-configure {
     if {[variant_isset gstreamer]} {
