@@ -69,12 +69,6 @@ patchfiles-append \
 configure.checks.implicit_int no
 configure.checks.implicit_function_declaration no
 
-# wine requires the program specified in INSTALL to create intermediate
-# directories; /usr/bin/install doesn't.
-# http://bugs.winehq.org/show_bug.cgi?id=35310
-configure.install \
-    ${worksrcpath}/tools/install-sh
-
 configure.args.x86_64 \
     --enable-archs=i386,x86_64 \
     --enable-win64
